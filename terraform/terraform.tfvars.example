@@ -1,0 +1,4 @@
+aws_region       = "region_name"
+aws_rds_pwd      = "db_pwd"
+aws_ami_ubuntu   = "ubuntu_ami"
+aws_instance_key = "bastion_host_access_key"
